@@ -1,0 +1,5 @@
+# Commands to start up a single UR physically
+roslaunch ur_robot_driver ur5_bringup.launch robot_ip:=192.168.0.42
+roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch
+roslaunch ur5_moveit_config moveit_rviz.launch config:=true
+rosrun wrs_ur_test ur_test.py
