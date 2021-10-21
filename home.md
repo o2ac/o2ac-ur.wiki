@@ -29,6 +29,6 @@ Consult the links below to access external resources related to the project.
 
 ## Troubleshooting
 
-[READ THIS FIRSTS (solutions to common problems)](troubleshooting)
+[READ THIS FIRST (solutions to common problems)](troubleshooting)
 
 [How to set a named port for a USB appliance](udev-rules)

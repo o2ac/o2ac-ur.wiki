@@ -6,7 +6,7 @@ If you have a problem, check below if it is already answered. If the steps don't
 
 Try these things in order:
 
-1. **Never forget to source after building**: `cd ~catkin_ws && source devel/setup.bash`
+1. **Never forget to source after building**: `cd ~catkin_ws && source devel/setup.bash` (or just `s` in the container)
 
 2. Clean and rebuild your workspace: `cd ~catkin_ws && catkin clean -y && catkin build`
 
@@ -73,8 +73,8 @@ If that does not help, consider asking for help, or rebuilding the docker image 
 * Unplug/Replug the USB cable.
 * Verify that the camera is plugged on a USB3.0 port. If the Realsense camera doesn't show up with `dmesg | grep Real` on the host then the cable might have a problem. You can also use `realsense-viewer` on the host.
 * If none of the above works and realsense is not installed on the host. Install the realsense camera on the host following the instruction and test that the installation went well with realsense-viewer.
-* After reboot, the camera might not work, in this case type the command `sudo modprobe uvcvideo`
-* Test realsense-viewer on the host and it should work again. 
+* After reboot, the camera might not work. In this case type the command `sudo modprobe uvcvideo`
+* Test `realsense-viewer` on the host and it should work again. 
 * If it's working, restart the docker so that the change in the kernel are effective inside the docker too.
 * Try `realsense-viewer` inside the docker and it should work.
 
@@ -117,4 +117,4 @@ https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-
 
 https://askubuntu.com/questions/363200/e-unable-to-correct-problems-you-have-held-broken-packages
 
-If you are running the realtime kernel, make sure that `echo $DOCKER_RUNTIME` returns `runc` (by running `export DOCKER_RUNTIME=runc` )
+If you are running the realtime kernel, make sure that `echo $DOCKER_RUNTIME` returns `runc` (by running `export DOCKER_RUNTIME=runc` ) on the hostß
