@@ -68,17 +68,18 @@ Setup the environment of the development machine with the following instructions
 
 ## Step 2: Build the Docker Image
 
-Create a virtual environment using Docker (= Docker image) on the development machine with the following instructions.
+Create a virtual environment using Docker (a Docker image) on the development machine with the following instructions.
 
-1.   Build (or download) the Docker image:
+1.   Build the Docker image:
 
      ```shell
+     cd ~/o2ac-ur/docker/o2ac-dev/ && python3 update_dockerfile.py
      cd ~/o2ac-ur/ && ./BUILD-DOCKER-IMAGE.sh
      ```
 
-     This script downloads the image from the Gitlab registry. Otherwise, it is built according to the instructions found in `~/o2ac-ur/docker/Dockerfile`.
+     This script builds the image according to the instructions found in `~/o2ac-ur/docker/Dockerfile`. The Python script updates the versions in the Dockerfile.
 
-> **Note 8:** You may want to use a wired connection to speed up these large download.
+> **Note 8:** You may want to use a wired connection to speed up the large downloads.
 
 ## Step 3: Run the Docker Container
 
