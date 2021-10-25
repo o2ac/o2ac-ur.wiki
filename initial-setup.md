@@ -24,7 +24,6 @@ Follow this step-by-step guide to perform the initial setup of the project on a 
 
 *   A machine running Ubuntu 18.04 LTS (Xenial Xerus) or higher, on an AMD64 architecture.
 *   Access to administrator privileges (`sudo`) on the Ubuntu machine.
-*   Access to developer privileges on the GitLab project at https://gitlab.com/o2ac/o2ac-ur.
 
 **Recommended:**
 
@@ -45,10 +44,10 @@ Setup the environment of the development machine with the following instructions
 2.   Clone the o2ac-ur project repository **into your home folder**:
 
      ```shell
-     cd ~/ && git clone https://gitlab.com/o2ac/o2ac-ur.git && cd ~/o2ac-ur/ && git submodule update --init
+     cd ~/ && git clone https://github.com/o2ac/o2ac-ur.git && cd ~/o2ac-ur/ && git submodule update --init
      ```
 
-     Enter your GitLab developer credentials if prompted.
+     Enter your Github developer credentials if prompted.
 3.   Configure the system environment:
 
      ```shell
@@ -140,8 +139,8 @@ Build and test the ROS environment (= Catkin workspace) inside the Docker contai
 
 From now, you can develop in simulation or on the real robot, if it is available on your network:
 
-*   Start developing in simulation: [https://gitlab.com/o2ac/o2ac-ur/wikis/simulator-development](simulator-development).
-*   Start developing on the robot: [https://gitlab.com/o2ac/o2ac-ur/wikis/robot-development](robot-development).
+*   Start developing in simulation: [o2ac-ur/wikis/simulator-development](simulator-development).
+*   Start developing on the robot: [o2ac-ur/wikis/robot-development](robot-development).
 
 ## Step 6: Learn the Advanced Functions
 

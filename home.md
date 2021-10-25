@@ -13,7 +13,7 @@ Follow the step-by-step guides below to get started.
 * [Test results & logs](test-log)
 * [Screw tools (how to make/order)](tools/tools)
 * [Robot and workspace configuration](robot-configuration) (general info about this project's structure)
-* [Contribution guidelines](https://gitlab.com/o2ac/o2ac-ur/blob/develop/CONTRIBUTING.md)
+* [Contribution guidelines](https://github.com/o2ac/o2ac-ur/blob/develop/CONTRIBUTING.md)
 
 ## External Resources
 
@@ -22,10 +22,10 @@ Consult the links below to access external resources related to the project.
 * ROS tutorials: [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials)
 * ROS answers: [https://answers.ros.org/questions/](https://answers.ros.org/questions/)
 
-## Pipeline Status
+<!-- ## Pipeline Status -->
 
-`devel`: [![pipeline status](https://gitlab.com/o2ac/ur-o2ac/badges/devel/pipeline.svg)](https://gitlab.com/o2ac/ur-o2ac/commits/devel)
-`master`: [![pipeline status](https://gitlab.com/o2ac/ur-o2ac/badges/master/pipeline.svg)](https://gitlab.com/o2ac/ur-o2ac/commits/master)
+<!-- `devel`: [![pipeline status](https://github.com/o2ac/ur-o2ac/badges/devel/pipeline.svg)](https://github.com/o2ac/ur-o2ac/commits/devel)
+`master`: [![pipeline status](https://github.com/o2ac/ur-o2ac/badges/master/pipeline.svg)](https://github.com/o2ac/ur-o2ac/commits/master) -->
 
 ## Troubleshooting
 

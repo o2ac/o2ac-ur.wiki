@@ -45,7 +45,7 @@ Remember that you can split Terminator terminals horizontally and vertically (Ct
      roslaunch o2ac_moveit_config demo.launch
      ```
 
-     If you encounter xacro errors, see [troubleshooting](https://gitlab.com/o2ac/o2ac-ur/-/wikis/troubleshooting#moveit-does-not-load-xacro-param-errors).
+     If you encounter xacro errors, see [troubleshooting](https://github.com/o2ac/o2ac-ur/wiki/troubleshooting#moveit-does-not-load-xacro--param-errors).
 
 3.  OPTIONAL: (Not maintained) To simulate cameras, physical parts and dynamics, you should launch Gazebo via `roslaunch`, and then MoveIt from a separate terminal window: 
 
