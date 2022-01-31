@@ -12,23 +12,19 @@ The most significant design difference between them is the use of suction.
 
 The M3 and M4 screw tools used a suction cup to pick the screw and detect success.
 The parts used in these tools are sold by [Sawa](https://sawahb.com/), a manufacturer in Iwate, Japan.
-One tool should cost between 1000-1500 USD, which is expensive, but they are extremely durable and reliable.
-The picture below shows the metal tools:
+One tool should cost between 1000-1500 USD, which is expensive for research, but they are extremely durable and reliable.
+The picture below shows the M4 metal screw tool:
 
 ![](tools/pic/wrs_screwtool_annotated.jpg)
 
-The 3D-printed set screw tool uses no suction and is significantly cheaper. 
-It can be used with wrenches like [this](https://www.asahi-tool.co.jp/product/catcher-wrench.html) that lock into the screw head, so that screws can be picked.
-It is possible to complete the assembly process with tools of this kind.
-The total cost of this tool should be below 100 USD (the costliest part are the linear guide rails).
-
-This section details the latter tool's design and assembly, so that others can reproduce a screwing system at low cost.
-
 # 3D printed screw tool
 
-We propose an extremely simple design of a screwing tool for the use of robots. 
-To fabricate it, order the standard parts in the purchase list, and 3D-print the customized parts. 
-Please feel free to try it out yourself.
+We also propose a set screw tool make from 3D-printed and standard parts, which uses no suction and is significantly cheaper. 
+It can be used with wrenches like [this](https://www.asahi-tool.co.jp/product/catcher-wrench.html) that lock into the screw head, so that screws can be picked. 
+It is possible to complete the assembly task with tools of this kind. 
+The total cost of this tool should be below 100 USD (the costliest part are the linear guide rails). 
+
+This section details the 3D printed tool's design and assembly, so that others can reproduce a screwing system at low cost.
 
 ## Motor
 We use [DYNAMIXEL XL-320](https://www.robotis.us/dynamixel-xl-320/), a compact and precise servo motor, which costs only 24 dollars. 
