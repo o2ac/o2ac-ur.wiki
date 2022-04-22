@@ -13,7 +13,7 @@ Follow the step-by-step guides below to get started.
 * [Test results & logs](test-log)
 * [Screw tools (how to make/order)](tools/tools)
 * [Robot and workspace configuration](robot-configuration) (general info about this project's structure)
-* [Contribution guidelines](https://github.com/o2ac/o2ac-ur/blob/develop/CONTRIBUTING.md)
+* [Contribution guidelines](https://github.com/o2ac/o2ac-ur/blob/main/CONTRIBUTING.md)
 
 ## External Resources
 
